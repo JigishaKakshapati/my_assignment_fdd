@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join a Team - Campus Sports Hub</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body class="Home">
+    <div class="navbar">
+      <img src="./assets/image/logo-removebg-preview.png" alt="logo" />
+      <h1></h1>
+      <nav>
+        <ul>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About Us</a></li>
+          <li><a href="./sports.html">Sports</a></li>
+          <li><a href="./calen.html">Calender/Events</a></li>
+          <li><a href="./join.html">Join a Team</a></li>
+          <li><a href="./highlights.html">Highlights</a></li>
+          <li><a href="./contact.html">Contact Us</a></li>
+          <li><a href="./signin.html">Sign In</a></li>
+          <li><a href="./register.html">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+      <h1>Join a Campus Sports Team</h1>
+    </header>
+<section>
+  <p>
+    Become part of our vibrant sports community! Whether you're a beginner or a pro, 
+    there's a team waiting for you. Select your sport, meet new people, improve your skills, and compete in exciting events!
+  </p>
+</section>
+
+<section>
+  <h2>Why Join?</h2>
+  <ul>
+    <li>Improve your fitness & skills</li>
+    <li>Meet like-minded students & make friends</li>
+    <li>Compete in tournaments & events</li>
+    <li>Represent your department or university</li>
+    <li>Have fun and relieve stress</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Available Teams</h2>
+  <div class="team-grid">
+    <div class="team-card">
+      <img src="./assets/image/footballteam.jpg" alt="Football Team">
+      <h3>Football</h3>
+      <p>Mon & Thu, 4-6 PM<br>Coach: Mr. Pritam Humagain</p>
+    </div>
+    <div class="team-card">
+      <img src="./assets/image/basketballteam.jpg" alt="Basketball Team">
+      <h3>Basketball</h3>
+      <p>Tue & Fri, 3-5 PM<br>Coach: Mr. Shuvam Shrestha</p>
+    </div>
+    <div class="team-card">
+      <img src="./assets/image/swimmingteam.jpg" alt="Swimming Team">
+      <h3>Swimming</h3>
+      <p>Wed & Sat, 10-12 AM<br>Coach: Mr. Rojan Maharjan</p>
+    </div>
+    <div class="team-card">
+      <img src="./assets/image/badmintonteam.jpg" alt="Badminton Team">
+      <h3>Badminton</h3>
+      <p>Tue & Thu, 5-7 PM<br>Coach: Ms. Dikshita Shrestha</p>
+    </div>
+    <div class="team-card">
+      <img src="./assets/image/ttteam.jpg" alt="Badminton Team">
+      <h3>Table Tennis</h3>
+      <p>Thu & Fri, 3-5 PM<br>Coach: Ms. Jigisha Shrestha</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Sign Up Now</h2>
+  <form id="joinTeamForm">
+    <label for="name">Full Name *</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email *</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="phone">Phone Number *</label>
+    <input type="tel" id="phone" name="phone" required>
+
+    <label for="sport">Select Sport *</label>
+    <select id="sport" name="sport" required>
+      <option value="">-- Please choose a sport --</option>
+      <option value="football">Football</option>
+      <option value="basketball">Basketball</option>
+      <option value="swimming">Swimming</option>
+      <option value="badminton">Badminton</option>
+      <option value="badminton">Table Tennis</option>
+    </select>
+
+    <label for="message">Additional Message</label>
+    <textarea id="message" name="message" rows="4"></textarea>
+
+    <button type="submit">Join Team</button>
+  </form>
+
+  <div id="successMsg">
+    <h3>Thank you for signing up!</h3>
+    <p>We'll contact you soon with more information about your chosen sport.</p>
+  </div>
+</section>
+
+<script>
+document.getElementById('joinTeamForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  this.style.display = 'none';
+  document.getElementById('successMsg').style.display = 'block';
+});
+</script>
+
+</body>
+</html>

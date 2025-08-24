@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Index Page</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body class="Home">
+   <div class="navbar">
+      <img src="./assets/image/logo-removebg-preview.png" alt="logo" />
+      <h1></h1>
+      <nav>
+        <ul>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About Us</a></li>
+          <li><a href="./sports.html">Sports</a></li>
+          <li><a href="./calen.html">Calender/Events</a></li>
+          <li><a href="./join.html">Join a Team</a></li>
+          <li><a href="./highlights.html">Highlights</a></li>
+          <li><a href="./contact.html">Contact Us</a></li>
+          <li><a href="./signin.html">Sign In</a></li>
+          <li><a href="./register.html">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="slideshow-container" aria-label="Automatic image slideshow">
+      <div class="navbar">
+      <img src="./assets/image/logo-removebg-preview.png" alt="logo" />
+      <h1></h1>
+      <nav>
+        <ul>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About Us</a></li>
+          <li><a href="./sports.html">Sports</a></li>
+          <li><a href="./calen.html">Calender/Events</a></li>
+          <li><a href="./join.html">Join a Team</a></li>
+          <li><a href="./highlights.html">Highlights</a></li>
+          <li><a href="./contact.html">Contact Us</a></li>
+          <li><a href="./signin.html">Sign In</a></li>
+          <li><a href="./register.html">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+      <div class="slide active">
+        <img
+          src="https://images.pexels.com/photos/46798/the-ball-stadion-football-the-pitch-46798.jpeg"
+          alt="Football"
+        />
+      </div>
+      <div class="slide">
+        <img
+          src="https://images.pexels.com/photos/358042/pexels-photo-358042.jpeg"
+          alt="Basketball"
+        />
+      </div>
+      <div class="slide">
+        <img
+          src="https://images.pexels.com/photos/1432039/pexels-photo-1432039.jpeg"
+          alt="Tennis"
+        />
+      </div>
+      <div class="slide">
+        <img
+          src="https://images.pexels.com/photos/9420724/pexels-photo-9420724.jpeg"
+          alt="cricket"
+        />
+      </div>
+      <div class="slide">
+        <img
+          src="https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg"
+          alt="Swimming"
+        />
+      </div>
+      <div class="slide">
+        <img
+          src="https://images.pexels.com/photos/1127120/pexels-photo-1127120.jpeg"
+          alt="Running"
+        />
+      </div>
+    </div>
+    <div class="intro">
+      <p>
+        <b>Welcome to the official website of
+        LBEF Sports Club</b> <br><br>
+        Your ultimate destination for sports,
+        teamwork, and excellence! Whether you're a passionate athlete, a sports
+        enthusiast, or just looking to stay active, our club offers a vibrant
+        community where talent meets opportunity. At LBEF, we
+        believe in fostering discipline, teamwork, and a competitive spirit
+        through a variety of sports. From thrilling football matches to intense
+        basketball showdowns, swimming races, and badminton tournaments, we
+        provide a platform for students to showcase their skills, stay fit, and
+        make lifelong memories. Join us in celebrating the spirit of
+        sportsmanship, dedication, and victory! <br><br>
+        <b>Our Mission</b> <br>
+        To promote a
+        healthy, active lifestyle among students while nurturing talent,
+        leadership, and teamwork through structured training, competitions, and
+        events. <br><br>
+        <b>Our Vision</b> <br> To become a leading college sports club that
+        inspires excellence, unity, and a lifelong love for sports. <br><br>
+        <b> Quick
+        Highlights</b> <br> Multiple Sports Football <br> Basketball <br> Swimming <br> Badminton
+        & more! <br> Expert Coaching Learn from experienced trainers.  Exciting
+        Events Tournaments, matches, and sports festivals.  Inclusive
+        Community Open to all skill levels! <br>
+        🔹 Ready to join the action?
+        "Join Now" or explore our sports offerings! <br><br>
+        <b>Upcoming Events</b> <br> 
+        Inter-College Football Championship [Date] <br> Basketball Tryouts [Date] <br>
+         Swimming Workshop [Date] <br> Featured Sports <br> Football Train with
+        the best, compete in leagues! <br> Basketball Fast-paced, high-energy
+        games. <br> Swimming Improve technique and endurance. <br> Badminton Speed,
+        agility, and precision. <br><br> Explore each sport in detail click on your
+        favorite!  Let's Play, Compete, and Win Together!  Join Now |
+      </p>
+    </div>
+    <script>
+      let currentIndex = 0;
+      const slides = document.querySelectorAll(".slide");
+      function showSlide(index) {
+        slides.forEach((slide, i) => {
+          slide.classList.remove("active");
+          if (i === index) {
+            slide.classList.add("active");
+          }
+        });
+      }
+      function nextSlide() {
+        currentIndex = (currentIndex + 1) % slides.length;
+        showSlide(currentIndex);
+      }
+      setInterval(nextSlide, 3000);
+    </script>
+  </body>
+</html>
